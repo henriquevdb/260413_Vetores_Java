@@ -1,0 +1,18 @@
+package vetor;
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class at1vet {
+	
+	public static void main(String[] args) { 
+
+	int[] vet = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+	
+	int i;
+
+	for(i=0;i<vet.length;i++) {
+		System.out.println(vet[i]);
+	}
+	}
+}
